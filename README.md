@@ -1,2 +1,9 @@
 # minimalnotes
-Small light weight sticky notes app with liquid glass UI for Mac. Uses ~25 MB of RAM, &lt;0.1% CPU and &lt;1MB of storage. Not vibe coded
+Small light weight sticky notes app with liquid glass UI for Mac. Uses ~25 MB of RAM, &lt;0.1% CPU and &lt;1MB of storage.
+
+Anyone is free to contribute, although double check AI Generated code.
+
+This app is not gatekeeper signed, so it might show a false alarm, just open System Settings, go to Privacy and security, scroll to bottom and allow access. You will need to enter sudo/administrator password.
+
+MIT Licence. Do anything you want, but give credit.
+
