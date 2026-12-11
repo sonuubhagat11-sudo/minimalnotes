@@ -11,6 +11,6 @@ This app is not gatekeeper signed, so it might show a false alarm, just open Sys
 Apache 2.0 License.
 
 Pictures:
+![Project screenshot](<./Pasted 2026-12-11 at 11.26.21 PM.png>)
 
-![Project screenshot](./images/Pasted 2026-12-11 at 11.26.21 PM.png)
 
