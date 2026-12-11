@@ -12,5 +12,11 @@ Apache 2.0 License.
 
 Pictures:
 ![Project screenshot](<./Pasted 2026-12-11 at 11.26.21 PM.png>)
+![Project screenshot](<./Pasted 2026-12-11 at 11.26.48 PM.png>)
+![Project screenshot](<./Pasted 2026-12-11 at 11.27.26 PM.png>)
+![Project screenshot](<./Pasted 2026-12-11 at 11.27.45 PM.png>)
+
+
+
 
 
