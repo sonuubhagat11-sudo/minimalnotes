@@ -8,5 +8,4 @@ Anyone is free to contribute, although double check AI Generated code.
 
 This app is not gatekeeper signed, so it might show a false alarm, just open System Settings, go to Privacy and security, scroll to bottom and allow access. You will need to enter sudo/administrator password.
 
-MIT Licence. Do anything you want, but give credit.
-
+Apache 2.0 License.
